@@ -13,6 +13,7 @@ QA Automation Engineer and SDET focused on reliable test automation, API quality
 
 ## Featured projects
 
+- ⭐ **[Glicera — Audio City Walk](https://github.com/gulcannce/glicera-app)**: my own iOS app, **live on the [App Store](https://apps.apple.com/app/glicera-audio-city-walk/id6846827078)**. A hands-free, location-aware audio walking guide built solo with Swift 6, SwiftUI, SwiftData and MapKit, covered by 270+ unit tests and bilingual XCUITest flows.
 - [AI Quality Lab](https://github.com/gulcannce/AI-Quality-Lab-portfolio-starter) — API testing, LLM response evaluation, prompt testing, hallucination detection and RAG quality checks.
 - [Automated API Software Testing in Node.js](https://github.com/gulcannce/Automated-API-Software-Testing-in-Node) — TypeScript, Vitest, Zod, Nock and GitHub Actions.
 - [Airbnb Playwright Tests](https://github.com/gulcannce/Airbnb-Playwright-Tests) — modern browser automation with Playwright.
